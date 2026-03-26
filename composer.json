@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-tcpa-compliance",
+    "description": "VICIdial TCPA Compliance Checklist [2026]",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "tcpa",
+        "compliance"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-tcpa-compliance/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialTcpaCompliance\\": "src/"
+        }
+    }
+}
